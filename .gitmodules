@@ -1,0 +1,24 @@
+[submodule "odonto-easy-web"]
+    path = odonto-easy-web
+    url = https://github.com/lucascardev/odonto-easy-web.git
+
+[submodule "odonto-easy-backend"]
+	path = odonto-easy-backend
+	url = https://github.com/lucascardev/odonto-easy-backend.git
+
+[submodule "odontoeasy-blog"]
+	path = odontoeasy-blog
+	url = https://github.com/lucascardev/nextjs-odontoeasy-blog.git
+
+[submodule "odontoeasy-frontend"]
+	path = odontoeasy-frontend
+	url = https://github.com/lucascardev/odontoeasy-frontend.git   
+
+[submodule "odontoeasy-landing-page"]
+	path = odontoeasy-landing-page
+	url = https://github.com/lucascardev/odontoeasy-landing-page.git
+
+   
+[submodule "odontoeasy-web-blog"]
+	path = odontoeasy-web-blog
+	url = https://github.com/lucascardev/odontoeasy-blog.git
