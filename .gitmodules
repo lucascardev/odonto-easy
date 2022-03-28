@@ -2,8 +2,8 @@
     path = odonto-easy-web
     url = https://github.com/lucascardev/odonto-easy-web.git
 
-[submodule "odonto-easy-backend"]
-	path = odonto-easy-backend
+[submodule "odontoeasy-backend"]
+	path = odontoeasy-backend
 	url = https://github.com/lucascardev/odonto-easy-backend.git
 
 [submodule "odontoeasy-blog"]
