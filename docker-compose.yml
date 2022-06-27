@@ -24,6 +24,7 @@ services:
       PGADMIN_DEFAULT_PASSWORD: "${DB_PGADMIN_PASSWORD}"
     volumes:
       - /home/lucascardev/Desenvolvimento/Docker-Compose/PGadmin4:/var/lib/pgadmin
+      - /home/lucascardev/docker-container/pgadmin/persist-data/servers.json:/pgadmin4/servers.json
       - /home/lucascardev/Documentos/Certificados/Database:/home/.postgresql
     ports:
       - "${DB_PGADMIN_PORT}:80"

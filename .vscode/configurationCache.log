@@ -1,0 +1,1 @@
+{"buildTargets":["down","logs","stop","up","up-db"],"launchTargets":[],"customConfigurationProvider":{"workspaceBrowse":{"browsePath":[],"compilerArgs":[]},"fileIndex":[]}}

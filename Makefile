@@ -18,7 +18,7 @@ stop:
 .PHONY: up-db
 
 up-db: 
-	docker-compose up -d db db_pgadmin
+	docker-compose up -d db pgadmin
 
 .PHONY: logs
 
