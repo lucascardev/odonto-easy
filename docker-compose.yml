@@ -22,6 +22,7 @@ services:
     environment:
       PGADMIN_DEFAULT_EMAIL: "${DB_PGADMIN_EMAIL}"
       PGADMIN_DEFAULT_PASSWORD: "${DB_PGADMIN_PASSWORD}"
+      PGADMIN_CONFIG_ENHANCED_COOKIE_PROTECTION: "False"
     volumes:
       - /home/lucascardev/Desenvolvimento/Docker-Compose/PGadmin4:/var/lib/pgadmin
       - /home/lucascardev/docker-container/pgadmin/persist-data/servers.json:/pgadmin4/servers.json
