@@ -1,6 +1,4 @@
 make all --print-data-base --no-builtin-variables --no-builtin-rules --question
-make: *** No rule to make target 'all'.  Stop.
-
 # GNU Make 4.2.1
 # Built for x86_64-pc-linux-gnu
 # Copyright (C) 1988-2016 Free Software Foundation, Inc.
@@ -8,7 +6,7 @@ make: *** No rule to make target 'all'.  Stop.
 # This is free software: you are free to change and redistribute it.
 # There is NO WARRANTY, to the extent permitted by law.
 
-# Make data base, printed on Tue Nov 22 22:28:29 2022
+# Make data base, printed on Thu Nov 24 20:55:05 2022
 
 # Variables
 
@@ -125,7 +123,7 @@ XDG_SESSION_DESKTOP = zorin
 # environment
 SSH_AUTH_SOCK = /run/user/1000/keyring/ssh
 # environment
-GIO_LAUNCHED_DESKTOP_FILE_PID = 130958
+GIO_LAUNCHED_DESKTOP_FILE_PID = 1981310
 # automatic
 %F = $(notdir $%)
 # environment
@@ -273,7 +271,7 @@ DB_USER = postgres
 # environment
 LANG = C
 # environment
-VSCODE_PID = 131002
+VSCODE_PID = 1981354
 # makefile (from '.env', line 8)
 HOST = 0.0.0.0
 # variable set hash-table stats:
@@ -286,9 +284,11 @@ HOST = 0.0.0.0
 # Directories
 
 # . (device 2053, inode 2883835): 17 files, no impossibilities.
+ 
+make: *** No rule to make target 'all'.  Stop.
+
 
 # 17 files, no impossibilities in 1 directories.
- 
 
 # Implicit Rules
 
@@ -382,6 +382,6 @@ down:
 # strcache performance: lookups = 53 / hit rate = 47%
 # hash-table stats:
 # Load=28/8192=0%, Rehash=0, Collisions=1/53=2%
-# Finished Make data base on Tue Nov 22 22:28:29 2022
+# Finished Make data base on Thu Nov 24 20:55:05 2022
 
  
