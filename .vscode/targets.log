@@ -1,281 +1,251 @@
 make all --print-data-base --no-builtin-variables --no-builtin-rules --question
-# GNU Make 4.2.1
+# GNU Make 4.3
 # Built for x86_64-pc-linux-gnu
-# Copyright (C) 1988-2016 Free Software Foundation, Inc.
+# Copyright (C) 1988-2020 Free Software Foundation, Inc.
 # License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
 # This is free software: you are free to change and redistribute it.
 # There is NO WARRANTY, to the extent permitted by law.
 
-# Make data base, printed on Thu Nov 24 20:55:05 2022
+# Make data base, printed on Thu Dec  8 18:47:55 2022
 
 # Variables
 
-# 'override' directive
-GNUMAKEFLAGS := 
-# automatic
-<D = $(patsubst %/,%,$(dir $<))
-# automatic
-?F = $(notdir $?)
-# makefile (from '.env', line 14)
-DB_HOST = db
 # environment
-DESKTOP_SESSION = zorin
+GDK_BACKEND = x11
+# environment
+LC_ALL = C
+# environment
+TERMINATOR_DBUS_NAME = net.tenshu.Terminator21a9d5db22c73a993ff0b42f64b396873
+# environment
+VSCODE_CWD = /home/lucascardev-kaisen/Área de trabalho/Projetos/odonto-easy
+# makefile (from '.env', line 27)
+DB_PGADMIN_PASSWORD = polpol123
+# environment
+TERMINATOR_UUID = urn:uuid:d403d158-f04d-4325-9ab0-6ca63a16bbd8
 # default
-.SHELLFLAGS := -c
+MAKE_COMMAND := make
 # environment
-XDG_SESSION_CLASS = user
+GTK3_MODULES = xapp-gtk3-module
+# environment
+QT_ACCESSIBILITY = 1
+# makefile (from '.env', line 26)
+DB_PGADMIN_EMAIL = lucasmatheussc97@gmail.com
+# automatic
+@D = $(patsubst %/,%,$(dir $@))
+# makefile (from '.env', line 1)
+NODE_ENV = development
+# environment
+VSCODE_HANDLES_UNCAUGHT_ERRORS = true
+# default
+.VARIABLES := 
+# environment
+PWD = /home/lucascardev-kaisen/Área de trabalho/Projetos/odonto-easy
+# makefile (from '.env', line 8)
+HOST = 0.0.0.0
+# automatic
+%D = $(patsubst %/,%,$(dir $%))
+# environment
+LSCOLORS = Gxfxcxdxbxegedabagacad
+# environment
+XDG_DATA_DIRS = /usr/share/mate:/usr/local/share/:/usr/share/
+# environment
+OLDPWD = /home/lucascardev-kaisen/Área de trabalho/Projetos
+# automatic
+^D = $(patsubst %/,%,$(dir $^))
+# automatic
+%F = $(notdir $%)
+# environment
+VSCODE_CODE_CACHE_PATH = /home/lucascardev-kaisen/.config/Code/CachedData/6261075646f055b99068d3688932416f2346dd3b
+# environment
+XDG_SESSION_PATH = /org/freedesktop/DisplayManager/Session0
+# environment
+LANG = C
 # makefile (from '.env', line 15)
 DB_PORT = 5432
+# makefile (from '.env', line 18)
+DB_NAME = odonto-easy-database
 # environment
-SNAP_COMMON = /var/snap/code/common
+XAUTHORITY = /home/lucascardev-kaisen/.Xauthority
+# default
+.LOADED := 
+# default
+.INCLUDE_DIRS = /usr/local/include /usr/include /usr/include
+# makefile
+MAKEFLAGS = pqrR
+# makefile (from '.env', line 25)
+DB_PGADMIN_PORT = 8060
+# makefile (from '.env', line 7)
+SERVER_PORT = 3333
+# makefile (from '.env', line 10)
+JWT_SECRET_KEY = eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhdSI6Imx4ZzphcGkiLCJzYyI6WyJrZzpyZWFkIiwiZXh0cmFjdGlvbjpyZWFkIl0sImFpIjoiYXBpOjBkMzVkMTU5LWQwM2ItMmVmNy1mMTVhLTc0Yzc5Mjc0NzVhNCIsInVpIjoidXNlcjpjMDNjMWVkZS1jMDdmLTY5OTEtZTMwMC1mNTRmMDdhMTAxMmQiLCJpYXQiOjE1OTc4NjYyOTJ9.Khi0DSJGAsET63OoxDkeY6lHlo4CQxlwGWTKg-tueI4
+# environment
+TERMINATOR_DBUS_PATH = /net/tenshu/Terminator2
+# makefile
+CURDIR := /home/lucascardev-kaisen/Área de trabalho/Projetos/odonto-easy
+# environment
+APPLICATION_INSIGHTS_NO_DIAGNOSTIC_CHANNEL = 1
+# automatic
+*D = $(patsubst %/,%,$(dir $*))
+# environment
+MFLAGS = -pqrR
+# environment
+SSH_AUTH_SOCK = /run/user/1000/keyring/ssh
+# default
+.SHELLFLAGS := -c
+# automatic
++D = $(patsubst %/,%,$(dir $+))
+# environment
+XDG_SESSION_DESKTOP = lightdm-xsession
+# makefile (from '.env', line 1)
+MAKEFILE_LIST := Makefile .env
+# automatic
+@F = $(notdir $@)
+# environment
+ZSH = /home/lucascardev-kaisen/.oh-my-zsh
+# environment
+VSCODE_PID = 658978
 # environment
 XDG_SESSION_TYPE = x11
 # automatic
 ?D = $(patsubst %/,%,$(dir $?))
 # environment
-IM_CONFIG_PHASE = 1
-# automatic
-@D = $(patsubst %/,%,$(dir $@))
-# environment
-XAUTHORITY = /run/user/1000/gdm/Xauthority
-# environment
-GDMSESSION = zorin
-# environment
-XMODIFIERS = @im=ibus
-# makefile
-CURDIR := /home/lucascardev/Área de Trabalho/Projetos/odontoeasy
-# makefile
-SHELL = /bin/sh
-# environment
-SNAP_DATA = /var/snap/code/113
-# environment
-VSCODE_NLS_CONFIG = {"locale":"pt-br","availableLanguages":{},"_languagePackSupport":true}
-# environment
-JOURNAL_STREAM = 8:59317
-# environment
-XDG_CONFIG_DIRS = /etc/xdg/xdg-zorin:/etc/xdg
-# environment
-SNAP_INSTANCE_NAME = code
-# environment
-SNAP_ARCH = amd64
-# makefile (from '.env', line 9)
-LEXIGRAM_KEY = eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhdSI6Imx4ZzphcGkiLCJzYyI6WyJrZzpyZWFkIiwiZXh0cmFjdGlvbjpyZWFkIl0sImFpIjoiYXBpOjBkMzVkMTU5LWQwM2ItMmVmNy1mMTVhLTc0Yzc5Mjc0NzVhNCIsInVpIjoidXNlcjpjMDNjMWVkZS1jMDdmLTY5OTEtZTMwMC1mNTRmMDdhMTAxMmQiLCJpYXQiOjE1OTc4NjYyOTJ9.Khi0DSJGAsET63OoxDkeY6lHlo4CQxlwGWTKg-tueI4
-# makefile (from '.env', line 1)
-MAKEFILE_LIST :=  Makefile .env
-# automatic
-@F = $(notdir $@)
-# environment
-GIO_LAUNCHED_DESKTOP_FILE = /var/lib/snapd/desktop/applications/code_code.desktop
-# environment
-USERNAME = lucascardev
-# environment
-XDG_DATA_DIRS = /usr/share/zorin:/home/lucascardev/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop
-# environment
-DBUS_SESSION_BUS_ADDRESS = unix:path=/run/user/1000/bus
-# environment
-_ = /snap/code/113/usr/share/code/code
-# environment
-MANAGERPID = 1576
-# environment
-VSCODE_CWD = /home/lucascardev
-# environment
-QT_STYLE_OVERRIDE = adwaita
-# environment
-GSETTINGS_SCHEMA_DIR = /snap/code/113/usr/share/glib-2.0/schemas
-# default
-MAKE_HOST := x86_64-pc-linux-gnu
-# environment
-PATH = /home/lucascardev/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:
-# makefile (from '.env', line 21)
-DATABASE_URL = "postgresql://postgres:1234@db:5432/odonto-easy-database?schema=public"
-# environment
-GPG_AGENT_INFO = /run/user/1000/gnupg/S.gpg-agent:0:1
-# environment
-SESSION_MANAGER = local/lucas-note:@/tmp/.ICE-unix/17948,unix/lucas-note:/tmp/.ICE-unix/17948
-# environment
-XDG_RUNTIME_DIR = /run/user/1000
-# environment
-GDK_PIXBUF_MODULE_FILE = /home/lucascardev/snap/code/common/.cache/gdk-pixbuf-loaders.cache
-# makefile (from '.env', line 1)
-NODE_ENV = development
-# environment
-SNAP = /snap/code/113
-# makefile (from '.env', line 10)
-JWT_SECRET_KEY = eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhdSI6Imx4ZzphcGkiLCJzYyI6WyJrZzpyZWFkIiwiZXh0cmFjdGlvbjpyZWFkIl0sImFpIjoiYXBpOjBkMzVkMTU5LWQwM2ItMmVmNy1mMTVhLTc0Yzc5Mjc0NzVhNCIsInVpIjoidXNlcjpjMDNjMWVkZS1jMDdmLTY5OTEtZTMwMC1mNTRmMDdhMTAxMmQiLCJpYXQiOjE1OTc4NjYyOTJ9.Khi0DSJGAsET63OoxDkeY6lHlo4CQxlwGWTKg-tueI4
-# makefile (from '.env', line 32)
-COMPOSE_HTTP_TIMEOUT = 300
-# environment
-SNAP_VERSION = 62610756
-# makefile (from '.env', line 11)
-JWT_EXPIRATION_TIME = 1h
-# environment
-XDG_MENU_PREFIX = gnome-
-# environment
-ELECTRON_RUN_AS_NODE = 1
-# environment
-INVOCATION_ID = 584c71aae3254f249e7d39754b1d6f1b
-# environment
-GDK_PIXBUF_MODULEDIR = /snap/code/113/usr/lib/x86_64-linux-gnu/gdk-pixbuf-2.0/2.10.0/loaders
-# default
-.FEATURES := target-specific order-only second-expansion else-if shortest-stem undefine oneshell archives jobserver output-sync check-symlink load
-# environment
-XDG_SESSION_DESKTOP = zorin
-# environment
-SSH_AUTH_SOCK = /run/user/1000/keyring/ssh
-# environment
-GIO_LAUNCHED_DESKTOP_FILE_PID = 1981310
-# automatic
-%F = $(notdir $%)
-# environment
-DISPLAY = :0
-# environment
-SNAP_INSTANCE_KEY = 
-# environment
-PWD = /home/lucascardev/Área de Trabalho/Projetos/odontoeasy
-# environment
-QT_QPA_PLATFORMTHEME = gtk3
-# default
-.LOADED := 
-# environment
-SSH_AGENT_PID = 15922
-# makefile (from '.env', line 27)
-DB_PGADMIN_PASSWORD = polpol123
-# environment
-ORIGINAL_XDG_CURRENT_DESKTOP = zorin:GNOME
-# environment
-GTK_MODULES = gail:atk-bridge
-# environment
-VSCODE_AMD_ENTRYPOINT = vs/workbench/api/node/extensionHostProcess
-# environment
-HOME = /home/lucascardev
-# environment
-VSCODE_CLI = 1
-# environment
-VSCODE_CODE_CACHE_PATH = /home/lucascardev/.config/Code/CachedData/6261075646f055b99068d3688932416f2346dd3b
-# environment
-LOGNAME = lucascardev
-# environment
-APPLICATION_INSIGHTS_NO_DIAGNOSTIC_CHANNEL = 1
-# environment
-SNAP_LIBRARY_PATH = /var/lib/snapd/lib/gl:/var/lib/snapd/lib/gl32:/var/lib/snapd/void
-# environment
-SNAP_CONTEXT = 3i2rQ67uGNTgk3qTGOqY5HmXMJy6StDl9eqwE8MowgZdmO5iua5R
-# environment
-ELECTRON_NO_ATTACH_CONSOLE = 1
-# makefile (from '.env', line 17)
-DB_PASSWORD = 1234
-# environment
-SNAP_USER_COMMON = /home/lucascardev/snap/code/common
-# environment
-VSCODE_HANDLES_UNCAUGHT_ERRORS = true
-# environment
-GNOME_DESKTOP_SESSION_ID = this-is-deprecated
-# automatic
-^D = $(patsubst %/,%,$(dir $^))
-# environment
-MAKELEVEL := 0
-# environment
-SNAP_REAL_HOME = /home/lucascardev
-# default
-MAKE = $(MAKE_COMMAND)
-# default
-MAKECMDGOALS := all
-# environment
-QT_IM_MODULE = ibus
-# environment
-SNAP_USER_DATA = /home/lucascardev/snap/code/113
-# environment
-SHLVL = 0
-# environment
-GNOME_SHELL_SESSION_MODE = zorin
-# default
-MAKE_VERSION := 4.2.1
-# environment
-USER = lucascardev
-# environment
-SNAP_REVISION = 113
-# makefile
-.DEFAULT_GOAL := up
-# environment
-XDG_CURRENT_DESKTOP = zorin:GNOME
-# automatic
-%D = $(patsubst %/,%,$(dir $%))
-# default
-MAKE_COMMAND := make
-# default
-.VARIABLES := 
+SESSION_MANAGER = local/lucascardev-kaisen:@/tmp/.ICE-unix/6253,unix/lucascardev-kaisen:/tmp/.ICE-unix/6253
 # automatic
 *F = $(notdir $*)
 # environment
-LANGUAGE = pt_BR:pt:en
+CHROME_DESKTOP = code-url-handler.desktop
 # environment
-VSCODE_IPC_HOOK = /run/user/1000/vscode-a2aa7741-1.73.1-main.sock
+DBUS_SESSION_BUS_ADDRESS = unix:path=/run/user/1000/bus
+# automatic
+<D = $(patsubst %/,%,$(dir $<))
 # environment
-BAMF_DESKTOP_FILE_HINT = /var/lib/snapd/desktop/applications/code_code.desktop
-# makefile (from '.env', line 26)
-DB_PGADMIN_EMAIL = lucasmatheussc97@gmail.com
-# makefile (from '.env', line 7)
-SERVER_PORT = 3333
+QT_SCALE_FACTOR = 1
+# environment
+VSCODE_NLS_CONFIG = {"locale":"pt-br","availableLanguages":{},"_languagePackSupport":true}
+# default
+MAKE_HOST := x86_64-pc-linux-gnu
 # makefile
-MAKEFLAGS = pqrR
+SHELL = /bin/sh
+# default
+MAKECMDGOALS := all
 # environment
-MFLAGS = -pqrR
-# automatic
-*D = $(patsubst %/,%,$(dir $*))
-# automatic
-+D = $(patsubst %/,%,$(dir $+))
+SHLVL = 1
+# makefile (from '.env', line 32)
+COMPOSE_HTTP_TIMEOUT = 300
 # environment
-GDK_BACKEND = x11
-# automatic
-+F = $(notdir $+)
-# makefile (from '.env', line 4)
-APP_NAME = odonto-easy-backend
+MAKELEVEL := 0
+# default
+MAKE = $(MAKE_COMMAND)
 # environment
-QT_ACCESSIBILITY = 1
-# makefile (from '.env', line 25)
-DB_PGADMIN_PORT = 8060
+PATH = /usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games
 # default
 MAKEFILES := 
 # environment
-SNAP_COOKIE = 3i2rQ67uGNTgk3qTGOqY5HmXMJy6StDl9eqwE8MowgZdmO5iua5R
-# automatic
-<F = $(notdir $<)
-# makefile (from '.env', line 31)
-DOCKER_CLIENT_TIMEOUT = 300
-# environment
-SNAP_NAME = code
-# environment
-LC_ALL = C
-# environment
-GJS_DEBUG_TOPICS = JS ERROR;JS LOG
+LANGUAGE = pt_BR:pt:en
 # automatic
 ^F = $(notdir $^)
-# makefile (from '.env', line 18)
-DB_NAME = odonto-easy-database
+# makefile (from '.env', line 17)
+DB_PASSWORD = 1234
+# environment
+MATE_DESKTOP_SESSION_ID = this-is-deprecated
+# makefile (from '.env', line 31)
+DOCKER_CLIENT_TIMEOUT = 300
+# automatic
+?F = $(notdir $?)
+# environment
+XDG_SEAT = seat0
+# environment
+XDG_CURRENT_DESKTOP = MATE
+# environment
+LS_COLORS = rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.swp=00;90:*.tmp=00;90:*.dpkg-dist=00;90:*.dpkg-old=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:
+# automatic
++F = $(notdir $+)
+# environment
+XDG_SEAT_PATH = /org/freedesktop/DisplayManager/Seat0
+# environment
+LESS = -R
+# environment
+DESKTOP_SESSION = lightdm-xsession
+# environment
+ORIGINAL_XDG_CURRENT_DESKTOP = MATE
+# 'override' directive
+GNUMAKEFLAGS := 
+# makefile (from '.env', line 14)
+DB_HOST = db
+# environment
+LOGNAME = lucascardev-kaisen
+# environment
+XDG_VTNR = 7
+# makefile
+.DEFAULT_GOAL := up
+# environment
+DISPLAY = :0
+# environment
+USER = lucascardev-kaisen
+# default
+MAKE_VERSION := 4.3
+# environment
+QT_FONT_DPI = 96
+# environment
+GIO_LAUNCHED_DESKTOP_FILE_PID = 658734
+# environment
+SSH_AGENT_PID = 6296
+# environment
+PAGER = less
+# environment
+_ = /usr/bin/code
+# environment
+XDG_RUNTIME_DIR = /run/user/1000
+# makefile (from '.env', line 16)
+DB_USER = postgres
+# environment
+GPG_AGENT_INFO = /run/user/1000/gnupg/S.gpg-agent:0:1
+# environment
+COLORTERM = truecolor
+# environment
+GTK_OVERLAY_SCROLLING = 0
+# environment
+XDG_SESSION_CLASS = user
+# environment
+VSCODE_AMD_ENTRYPOINT = vs/workbench/api/node/extensionHostProcess
+# environment
+HOME = /home/lucascardev-kaisen
+# environment
+ELECTRON_RUN_AS_NODE = 1
+# environment
+VSCODE_IPC_HOOK = /run/user/1000/vscode-56e3556b-1.73.1-main.sock
+# environment
+TERM = xterm-256color
+# environment
+XDG_SESSION_ID = 2
+# makefile (from '.env', line 9)
+LEXIGRAM_KEY = eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJhdSI6Imx4ZzphcGkiLCJzYyI6WyJrZzpyZWFkIiwiZXh0cmFjdGlvbjpyZWFkIl0sImFpIjoiYXBpOjBkMzVkMTU5LWQwM2ItMmVmNy1mMTVhLTc0Yzc5Mjc0NzVhNCIsInVpIjoidXNlcjpjMDNjMWVkZS1jMDdmLTY5OTEtZTMwMC1mNTRmMDdhMTAxMmQiLCJpYXQiOjE1OTc4NjYyOTJ9.Khi0DSJGAsET63OoxDkeY6lHlo4CQxlwGWTKg-tueI4
+# default
+.RECIPEPREFIX := 
+# automatic
+<F = $(notdir $<)
 # default
 SUFFIXES := 
 # environment
-SNAP_REEXEC = 
+VSCODE_CLI = 1
 # environment
-CHROME_DESKTOP = code-url-handler.desktop
+ELECTRON_NO_ATTACH_CONSOLE = 1
+# makefile (from '.env', line 11)
+JWT_EXPIRATION_TIME = 1h
 # environment
-WINDOWPATH = 2
+VTE_VERSION = 7001
+# makefile (from '.env', line 21)
+DATABASE_URL = "postgresql://postgres:1234@db:5432/odonto-easy-database?schema=public"
+# environment
+XDG_GREETER_DATA_DIR = /var/lib/lightdm/data/lucascardev-kaisen
 # default
-.INCLUDE_DIRS = /usr/include /usr/local/include /usr/include
+.FEATURES := target-specific order-only second-expansion else-if shortest-stem undefine oneshell nocomment grouped-target extra-prereqs archives jobserver output-sync check-symlink load
+# makefile (from '.env', line 4)
+APP_NAME = odonto-easy-backend
 # environment
-GJS_DEBUG_OUTPUT = stderr
-# makefile (from '.env', line 16)
-DB_USER = postgres
-# default
-.RECIPEPREFIX := 
-# environment
-LANG = C
-# environment
-VSCODE_PID = 1981354
-# makefile (from '.env', line 8)
-HOST = 0.0.0.0
+GDMSESSION = lightdm-xsession
 # variable set hash-table stats:
-# Load=132/1024=13%, Rehash=0, Collisions=21/159=13%
+# Load=117/1024=11%, Rehash=0, Collisions=7/149=5%
 
 # Pattern-specific Variable Values
 
@@ -283,10 +253,7 @@ HOST = 0.0.0.0
 
 # Directories
 
-# . (device 2053, inode 2883835): 17 files, no impossibilities.
- 
-make: *** No rule to make target 'all'.  Stop.
-
+# . (device 43, inode 332514): 17 files, no impossibilities.
 
 # 17 files, no impossibilities in 1 directories.
 
@@ -295,6 +262,36 @@ make: *** No rule to make target 'all'.  Stop.
 # No implicit rules.
 
 # Files
+
+# Not a target:
+.env:
+#  Implicit rule search has been done.
+#  Last modified 2022-11-29 21:58:42.102752134
+#  File has been updated.
+#  Successfully updated.
+
+# Not a target:
+Makefile:
+#  Implicit rule search has been done.
+#  Last modified 2022-11-29 21:58:42.1067522
+#  File has been updated.
+#  Successfully updated.
+
+logs:
+#  Phony target (prerequisite of .PHONY).
+#  Implicit rule search has not been done.
+#  File does not exist.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 26):
+	docker-compose logs -f
+
+up:
+#  Phony target (prerequisite of .PHONY).
+#  Implicit rule search has not been done.
+#  File does not exist.
+#  File has not been updated.
+#  recipe to execute (from 'Makefile', line 6):
+	docker-compose up -d
 
 stop:
 #  Phony target (prerequisite of .PHONY).
@@ -305,31 +302,17 @@ stop:
 	docker-compose stop
 
 # Not a target:
+.DEFAULT:
+#  Implicit rule search has not been done.
+#  Modification time never checked.
+#  File has not been updated.
+
+# Not a target:
 all:
 #  Command line target.
 #  Implicit rule search has been done.
 #  File does not exist.
 #  File has not been updated.
-
-.PHONY: up down stop up-db logs
-#  Implicit rule search has not been done.
-#  Modification time never checked.
-#  File has not been updated.
-
-up:
-#  Phony target (prerequisite of .PHONY).
-#  Implicit rule search has not been done.
-#  File does not exist.
-#  File has not been updated.
-#  recipe to execute (from 'Makefile', line 6):
-	docker-compose up -d
-
-# Not a target:
-Makefile:
-#  Implicit rule search has been done.
-#  Last modified 2022-05-02 14:40:03.713478174
-#  File has been updated.
-#  Successfully updated.
 
 up-db:
 #  Phony target (prerequisite of .PHONY).
@@ -339,26 +322,10 @@ up-db:
 #  recipe to execute (from 'Makefile', line 21):
 	docker-compose up -d db pgadmin
 
-# Not a target:
-.env:
-#  Implicit rule search has been done.
-#  Last modified 2022-06-27 17:17:07.422522986
-#  File has been updated.
-#  Successfully updated.
-
-# Not a target:
-.DEFAULT:
+.PHONY: up down stop up-db logs
 #  Implicit rule search has not been done.
 #  Modification time never checked.
 #  File has not been updated.
-
-logs:
-#  Phony target (prerequisite of .PHONY).
-#  Implicit rule search has not been done.
-#  File does not exist.
-#  File has not been updated.
-#  recipe to execute (from 'Makefile', line 26):
-	docker-compose logs -f
 
 down:
 #  Phony target (prerequisite of .PHONY).
@@ -371,6 +338,9 @@ down:
 # files hash-table stats:
 # Load=11/1024=1%, Rehash=0, Collisions=0/36=0%
 # VPATH Search Paths
+ 
+make: *** No rule to make target 'all'.  Stop.
+
 
 # No 'vpath' search paths.
 
@@ -381,7 +351,7 @@ down:
 
 # strcache performance: lookups = 53 / hit rate = 47%
 # hash-table stats:
-# Load=28/8192=0%, Rehash=0, Collisions=1/53=2%
-# Finished Make data base on Thu Nov 24 20:55:05 2022
+# Load=28/8192=0%, Rehash=0, Collisions=0/53=0%
+# Finished Make data base on Thu Dec  8 18:47:55 2022
 
  

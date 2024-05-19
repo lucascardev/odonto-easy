@@ -1,5 +1,5 @@
 make --dry-run --always-make --keep-going --print-directory
-make: Entering directory '/home/lucascardev/Área de Trabalho/Projetos/odontoeasy'
+make: Entering directory '/home/lucascardev-kaisen/Área de trabalho/Projetos/odonto-easy'
 docker-compose up -d
-make: Leaving directory '/home/lucascardev/Área de Trabalho/Projetos/odontoeasy'
+make: Leaving directory '/home/lucascardev-kaisen/Área de trabalho/Projetos/odonto-easy'
  
